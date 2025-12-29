@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Models/Duck.glb</file>
+        <file>Models/Fish.glb</file>
+        <file>Models/Bottle.glb</file>
+        <file>Models/Test.glb</file>
+        <file>Models/cube.glb</file>
+        <file>Models/cube2.glb</file>
+        <file>Models/Box.glb</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>Textures/sky-cube/nx.png</file>
+        <file>Textures/sky-cube/ny.png</file>
+        <file>Textures/sky-cube/nz.png</file>
+        <file>Textures/sky-cube/px.png</file>
+        <file>Textures/sky-cube/py.png</file>
+        <file>Textures/sky-cube/pz.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>Shaders/skybox.fs</file>
+        <file>Shaders/skybox.vs</file>
+        <file>Shaders/model.fs</file>
+        <file>Shaders/model.vs</file>
+    </qresource>
+</RCC>
